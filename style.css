@@ -123,3 +123,11 @@ textarea{min-height:220px;resize:vertical}
 .btn.secondary{background:#e8f0f4;color:#075b9a;border-color:#a8bfca;text-decoration:underline}
 @media(max-width:760px){.wrap{margin:0;padding:0 12px;border-left:0;border-right:0}.content{padding:18px 2px}.mast{padding:16px 14px 13px}.heading{font-size:26px}.hero{grid-template-columns:1fr}.hero-year{font-size:30px}.podium{grid-template-columns:1fr}.stat{min-width:130px}.game{grid-template-columns:32px 1fr 70px;gap:7px}.points{font-size:16px}.aggregate-card{gap:9px}.aggregate-card img,.aggregate-card .image-placeholder{flex-basis:78px;width:78px;height:60px}.aggregate-card .aggregate-card-points{flex-basis:68px;font-size:15px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.merge-list{grid-template-columns:repeat(2,minmax(0,1fr))}.honorable-list{columns:2}.footer{padding:12px 14px}}
 @media(max-width:480px){.logo{font-size:26px}.nav{padding:0 5px}.nav a{font-size:13px;padding:9px 9px}.individual-list,.honorable-list{columns:1}.merge-list{grid-template-columns:1fr}.table{font-size:12px}.table th,.table td{padding:6px 5px}.game-profile-head{gap:10px}.game-profile-art,.game-profile-placeholder{width:88px;height:124px;flex-basis:88px}}
+
+/* SEO/content update */
+a.logo,a.logo:visited,a.logo:hover{color:#fff;text-decoration:none;display:inline-block}
+.lede{font-size:16px;line-height:1.6;max-width:900px}
+.inprogress{background:#fff6dd;border:1px solid #d9b85c;padding:10px 12px;margin:12px 0}
+.agg-rank{display:inline-block;font:bold 11px Arial,Helvetica,sans-serif;color:#29495b;background:#e5eff4;border:1px solid #b5c9d2;padding:1px 5px;margin-left:6px;white-space:nowrap}
+.picks td:first-child{white-space:nowrap}
+.teaser{background:#e8f0f4;border:1px solid #b5c9d2;padding:12px 14px;margin:14px 0}
